@@ -1,0 +1,24 @@
+# Calculator functions module
+
+def add(a, b):
+  """Add two numbers"""
+  return a + b
+
+def subtract(x, y):
+  """Subtract two numbers"""
+  return x - y
+
+def multiply(x, y):
+  """Multiply two numbers"""
+  return x * y
+
+def divide(x, y):
+  """Divide two numbers"""
+  return x / y
+
+
+# Test the functions
+print("Addition:", add(10, 5))
+print("Subtraction:", subtract(14, 5))
+print("Multiplication:", multiply(14, 5))
+print("Division:", divide(20, 5))
